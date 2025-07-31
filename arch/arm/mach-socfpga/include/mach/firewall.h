@@ -82,4 +82,11 @@
 	writel(data, SOCFPGA_FW_MPU_DDR_SCR_ADDRESS + (reg))
 #endif
 
+/* System Manager secure transaction register (SDMMC/NAND DMA access) */
+#define SECURE_TRANS_OFFS			0x190
+#define SECURE_TRANS_REG			(SOCFPGA_SYSMGR_ADDRESS + \
+						 SECURE_TRANS_OFFS)
+#define SECURE_TRANS_RESET			0x0
+#define SECURE_TRANS_SET			0x33
+
 #endif /* _FIREWALL_H_ */

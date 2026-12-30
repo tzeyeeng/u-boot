@@ -25,7 +25,7 @@
 	disable-wp;
 	non-removable;
 	cap-mmc-highspeed;
-	/* mmc-ddr-1_8v; */
+	mmc-ddr-1_8v;
 	/* mmc-hs200-1_8v;*/
 	/* mmc-hs400-1_8v;*/
 	bus-width = <8>;
@@ -33,7 +33,7 @@
 	vqmmc-supply = <&emmc_io_1v8_reg>;
 	max-frequency = <200000000>;
 	sdhci-caps = <0x00000000 0x0004c800>;	/* SDHCI_CAN_DO_8BIT */
-	sdhci-caps-mask = <0x00000007 0x0004ff00>;
+	sdhci-caps-mask = <0x00000003 0x0004ff00>;
 
 	/* eMMC legacy mode timing configuration */
 	cdns,phy-dqs-timing-delay-sd-ds = <0x00780000>;

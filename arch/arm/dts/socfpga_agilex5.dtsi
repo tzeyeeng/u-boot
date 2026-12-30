@@ -332,6 +332,7 @@
 			fifo-depth = <0x800>;
 			iommus = <&smmu 5>;
 			status = "disabled";
+			no-1-8-v;
 		};
 
 		nand: nand@10b80000 {
